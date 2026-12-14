@@ -57,7 +57,7 @@ function hienThiDanhSach() {
         khungHienThi.appendChild(theGame);
     });
 }
-btnThem.addEventListener("click", () => {
+themGame.addEventListener("click", () => {
     // Gắn bộ lắng nghe sk
     const tenMoi = locGame.value.trim();
     // lấy chuỗi chữ user nhập (.value) và bỏ dấu cách thừa ở hai đầu (.trim())
