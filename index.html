@@ -1,32 +1,32 @@
-// Báo cho trình duyệt (Chrome/Edge) biết file này viết theo chuẩn HTML5 mới nhất 
+<!-- Báo cho trình duyệt (Chrome/Edge) biết file này viết theo chuẩn HTML5 mới nhất -->
 <!DOCTYPE html>
 <html lang="vi">
-// khai báo ngôn ngữ  là Tiếng việt
+<!-- khai báo ngôn ngữ  là Tiếng việt -->
 <head>
-    // đầu não chứ thông tin cấu hình ngầm, KO HIỂU THI ra màn hình
+    <!-- đầu não chứ thông tin cấu hình ngầm, KO HIỂU THI ra màn hình -->
     <meta charset="UTF-8">
-    // bảng mã ký tự quốc tế giúp hiển thị tiếng việt có dấu ko bị lỗi fond
+    <!-- bảng mã ký tự quốc tế giúp hiển thị tiếng việt có dấu ko bị lỗi fond -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    // meta thẻ khai báo dữ liệu (metadata), thuộc loại thẻ đơn (ko cần thẻ đóng </>)
-    // viewport : Vùng nhìn thấy 
-    // width =device-width : ép chiều rộng trang web bằng chiều rộng của thiết bị
-    initial-scale=1.0 : mức phóng to ban đầu 100% (ko tự phóng to hay thu nhỏ)
+    <!-- meta thẻ khai báo dữ liệu (metadata), thuộc loại thẻ đơn (ko cần thẻ đóng </>) -->
+    <!-- viewport : Vùng nhìn thấy -->
+    <!-- width =device-width : ép chiều rộng trang web bằng chiều rộng của thiết bị -->
+    <!-- initial-scale=1.0 : mức phóng to ban đầu 100% (ko tự phóng to hay thu nhỏ) -->
     <title>Danh sách Game Review</title>
-    // hiển thị tab
+    <!-- hiển thị tab -->
     <link rel="stylesheet" href="css/style.css">
-    // link : liên kết tài nguyên ngoài vào file HTML
-    // rel : relationship (mối quan hệ) giữa file HTML và file CSS
-    // href : hypertext reference (đường dẫn đi từ vị trí hiện tại của index.html, chui vào thư mục css và lấy file style.css)
+    <!-- link : liên kết tài nguyên ngoài vào file HTML -->
+    <!-- rel : relationship (mối quan hệ) giữa file HTML và file CSS -->
+    <!-- href : hypertext reference (đường dẫn đi từ vị trí hiện tại của index.html, chui vào thư mục css và lấy file style.css) -->
 </head>
 <body>
-    // body : mọi thứ trong thẻ sẽ hiện hết trên màn hình
+    <!-- body : mọi thứ trong thẻ sẽ hiện hết trên màn hình -->
     <h1>Danh sách Game Nổi Bật</h1>
-    // h1 : tiêu đề lớn nhất trong trang web
+    <!-- h1 : tiêu đề lớn nhất trong trang web -->
     <div>
-        // div....   : (Division) : 1 khối hộp chữ nhật vô hình dùng để gom nhóm các thẻ con lại với nhau để qly
-        <input type=""text" id="input-ten-game" placeholder="Nhập tên game...">
-        // input type="text"  tạo ô nhập văn bản cho tên game
-        // id đặt tên định danh duy nhất để JS tìm tới lấy chữ
+        <!-- div....   : (Division) : 1 khối hộp chữ nhật vô hình dùng để gom nhóm các thẻ con lại với nhau để qly -->
+        <input type="text" id="input-ten-game" placeholder="Nhập tên game...">
+        <!-- input type="text"  tạo ô nhập văn bản cho tên game -->
+        <!-- id đặt tên định danh duy nhất để JS tìm tới lấy chữ -->
         // placeholder : chữ mờ hiện trong ô nhập văn bản để gợi ý
         <input type="text" id="input-anh-bia" placeholder="Dán link ảnh bìa (URL)">
         <input type="number" id="input-diem" placeholder="Nhập điểm đánh giá (0-10)" min="0" max="10" step="0.1">
@@ -34,11 +34,11 @@
     </div>
 
     <hr>
-    // hr : vạch ngang chia cách nội dung
+    <!-- hr : vạch ngang chia cách nội dung -->
     <div id="danh-sach-game"></div>
-    // Tạo 1 khung chứa rỗn, chờ JavaScript tự động sinh các thẻ game (kèm ảnh) và chèn vào bên trong
+    <!-- Tạo 1 khung chứa rỗn, chờ JavaScript tự động sinh các thẻ game (kèm ảnh) và chèn vào bên trong -->
     <script src="js/main.js"></script>
-    // script : thẻ nhúng mã lệnh JavaScript vào file HTML, luôn ở trước thẻ /body để chắc chắn id ở trên đã vẽ xong trước khi JS đi tìm
-    // src : "js/main.js" : giúp bạn viết code JS ở 1 file riêng rồi nhúng nó vào chạy chung
+    <!-- script : thẻ nhúng mã lệnh JavaScript vào file HTML, luôn ở trước thẻ /body để chắc chắn id ở trên đã vẽ xong trước khi JS đi tìm -->
+    <!-- src : "js/main.js" : giúp bạn viết code JS ở 1 file riêng rồi nhúng nó vào chạy chung -->
 </body>
 </html>
